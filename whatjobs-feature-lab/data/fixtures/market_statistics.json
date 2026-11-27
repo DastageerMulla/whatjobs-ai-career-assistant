@@ -1,0 +1,18 @@
+[
+  {"role":"Software Engineer","location":"London","demand":"high","related_roles":["Backend Developer","DevOps Engineer","Full Stack Developer"]},
+  {"role":"Software Engineer","location":"Manchester","demand":"high","related_roles":["Python Developer","Platform Engineer","Web Developer"]},
+  {"role":"Data Analyst","location":"Manchester","demand":"high","related_roles":["BI Analyst","Business Analyst","Data Scientist"]},
+  {"role":"Data Analyst","location":"Leeds","demand":"medium","related_roles":["Reporting Analyst","BI Developer","Commercial Analyst"]},
+  {"role":"Customer Support Executive","location":"Birmingham","demand":"high","related_roles":["Customer Success Specialist","Service Adviser","Support Team Leader"]},
+  {"role":"Customer Support Executive","location":"Glasgow","demand":"medium","related_roles":["Customer Adviser","Account Coordinator","Helpdesk Analyst"]},
+  {"role":"Marketing Manager","location":"London","demand":"high","related_roles":["Growth Manager","Brand Manager","Digital Marketing Manager"]},
+  {"role":"Marketing Manager","location":"Manchester","demand":"medium","related_roles":["Campaign Manager","Content Manager","Performance Marketing Manager"]},
+  {"role":"Project Manager","location":"Leeds","demand":"high","related_roles":["Programme Manager","Delivery Manager","PMO Analyst"]},
+  {"role":"DevOps Engineer","location":"London","demand":"high","related_roles":["Platform Engineer","Cloud Engineer","Site Reliability Engineer"]},
+  {"role":"Product Manager","location":"Manchester","demand":"high","related_roles":["Product Owner","Product Analyst","Delivery Lead"]},
+  {"role":"Sales Executive","location":"Glasgow","demand":"medium","related_roles":["Account Executive","Business Development Executive","Sales Consultant"]},
+  {"role":"Business Analyst","location":"Leeds","demand":"medium","related_roles":["Systems Analyst","Process Analyst","Product Analyst"]},
+  {"role":"UX Designer","location":"Manchester","demand":"medium","related_roles":["Product Designer","UI Designer","UX Researcher"]},
+  {"role":"Operations Manager","location":"Birmingham","demand":"high","related_roles":["Regional Manager","Service Delivery Manager","Logistics Manager"]}
+]
+

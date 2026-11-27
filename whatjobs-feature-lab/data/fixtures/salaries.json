@@ -1,0 +1,18 @@
+[
+  {"role":"Software Engineer","location":"London","minimum":45000,"average":62000,"maximum":85000,"currency":"GBP"},
+  {"role":"Software Engineer","location":"Manchester","minimum":40000,"average":53000,"maximum":68000,"currency":"GBP"},
+  {"role":"Data Analyst","location":"Manchester","minimum":30000,"average":41000,"maximum":55000,"currency":"GBP"},
+  {"role":"Data Analyst","location":"Leeds","minimum":29000,"average":39000,"maximum":51000,"currency":"GBP"},
+  {"role":"Customer Support Executive","location":"Birmingham","minimum":24000,"average":29000,"maximum":35000,"currency":"GBP"},
+  {"role":"Customer Support Executive","location":"Glasgow","minimum":23000,"average":28000,"maximum":34000,"currency":"GBP"},
+  {"role":"Customer Success Manager","location":"London","minimum":35000,"average":43000,"maximum":52000,"currency":"GBP"},
+  {"role":"Marketing Manager","location":"London","minimum":40000,"average":52000,"maximum":68000,"currency":"GBP"},
+  {"role":"Marketing Manager","location":"Manchester","minimum":36000,"average":47000,"maximum":60000,"currency":"GBP"},
+  {"role":"Project Manager","location":"Leeds","minimum":38000,"average":50000,"maximum":65000,"currency":"GBP"},
+  {"role":"DevOps Engineer","location":"London","minimum":55000,"average":72000,"maximum":95000,"currency":"GBP"},
+  {"role":"Product Manager","location":"Manchester","minimum":44000,"average":58000,"maximum":75000,"currency":"GBP"},
+  {"role":"Sales Executive","location":"Glasgow","minimum":25000,"average":35000,"maximum":50000,"currency":"GBP"},
+  {"role":"Business Analyst","location":"Leeds","minimum":35000,"average":47000,"maximum":60000,"currency":"GBP"},
+  {"role":"Operations Manager","location":"Birmingham","minimum":37000,"average":49000,"maximum":63000,"currency":"GBP"}
+]
+

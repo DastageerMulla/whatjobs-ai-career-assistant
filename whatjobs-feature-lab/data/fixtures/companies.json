@@ -1,0 +1,13 @@
+[
+  {"id":"company-001","slug":"northstar-digital","name":"Northstar Digital","verified":true,"logo":"/static/images/northstar.svg","industry":"Technology","headquarters":"London","description":"A cloud product studio building customer platforms for UK businesses."},
+  {"id":"company-002","slug":"bright-data-labs","name":"Bright Data Labs","verified":true,"logo":"/static/images/bright-data.svg","industry":"Data & Analytics","headquarters":"Manchester","description":"An analytics consultancy helping organisations turn operational data into decisions."},
+  {"id":"company-003","slug":"greenline-energy","name":"Greenline Energy","verified":true,"logo":"/static/images/greenline.svg","industry":"Renewable Energy","headquarters":"Leeds","description":"A renewable-energy provider developing cleaner infrastructure across the UK."},
+  {"id":"company-004","slug":"citycare-health","name":"CityCare Health","verified":true,"logo":"/static/images/citycare.svg","industry":"Healthcare","headquarters":"Birmingham","description":"A digital-first healthcare network focused on accessible community services."},
+  {"id":"company-005","slug":"apex-retail","name":"Apex Retail","verified":true,"logo":"/static/images/apex.svg","industry":"Retail","headquarters":"London","description":"A multichannel retailer investing in modern customer and fulfilment technology."},
+  {"id":"company-006","slug":"harbour-finance","name":"Harbour Finance","verified":true,"logo":"/static/images/harbour.svg","industry":"Financial Services","headquarters":"London","description":"A financial-services company building straightforward digital products for consumers."},
+  {"id":"company-007","slug":"orbit-logistics","name":"Orbit Logistics","verified":true,"logo":"/static/images/orbit.svg","industry":"Logistics","headquarters":"Birmingham","description":"A national logistics operator using technology to improve delivery reliability."},
+  {"id":"company-008","slug":"pixel-craft-studio","name":"Pixel Craft Studio","verified":true,"logo":"/static/images/pixel-craft.svg","industry":"Creative Technology","headquarters":"Manchester","description":"A product design and engineering studio serving growing digital brands."},
+  {"id":"company-009","slug":"summit-consulting","name":"Summit Consulting","verified":true,"logo":"/static/images/summit.svg","industry":"Professional Services","headquarters":"Leeds","description":"A business transformation consultancy working with public and private organisations."},
+  {"id":"company-010","slug":"everwell-services","name":"Everwell Services","verified":true,"logo":"/static/images/everwell.svg","industry":"Business Services","headquarters":"Glasgow","description":"A customer-operations specialist supporting service teams across the UK."}
+]
+

@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Company Job Hubs{% endblock %}
+{% block content %}
+<section class="page-heading"><span class="eyebrow">Verified employer profiles</span><h1>Company Job Hubs</h1></section>
+<form id="company-form" class="panel form-grid">
+  <label>Company<select name="slug"><option value="northstar-digital">Northstar Digital</option><option value="bright-data-labs">Bright Data Labs</option><option value="greenline-energy">Greenline Energy</option><option value="citycare-health">CityCare Health</option><option value="apex-retail">Apex Retail</option></select></label>
+  <button type="submit">View company jobs</button>
+</form>
+<div id="company-result" class="result" aria-live="polite"></div>
+{% endblock %}
+

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="app-version" content="0.3.6">
+  <title>{% block title %}WhatJobs AI Career Tools{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='app.css', v='0.3.6') }}">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="{{ url_for('web.home') }}"><img src="{{ url_for('static', filename='whatjobs-logo.svg', v='0.3.6') }}" alt="WhatJobs"></a>
+    <nav class="header-nav" aria-label="Feature navigation">
+      <a href="{{ url_for('web.local_market_page') }}">Markets</a>
+      <a href="{{ url_for('web.company_hubs_page') }}">Companies</a>
+      <a href="{{ url_for('web.career_matcher_page') }}">Career Matcher</a>
+      <a href="{{ url_for('web.interview_practice_page') }}">Interview Practice</a>
+    </nav>
+    <a class="header-button" href="{{ url_for('web.local_market_page') }}">Search Jobs</a>
+  </header>
+  <main class="container">{% block content %}{% endblock %}</main>
+  <footer><div><b>whatjobs?</b> AI Career Tools</div><span>Local demonstration · Jobs, salaries and companies are sample data · Build 0.3.6</span></footer>
+  <script src="{{ url_for('static', filename='app.js', v='0.3.6') }}" defer></script>
+</body>
+</html>
+

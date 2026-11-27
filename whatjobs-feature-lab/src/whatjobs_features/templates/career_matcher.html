@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block title %}AI Career Matcher{% endblock %}
+{% block content %}
+<section class="career-hero"><div><span class="eyebrow light">WhatJobs AI · Powered by Gemini</span><h1>Find the career that fits your experience.</h1><p>Upload your CV or describe your skills to discover suitable roles, skill gaps, salaries and current opportunities.</p></div><div class="hero-stat"><strong>1–5</strong><span>quality career matches based on your profile</span></div></section>
+<div class="content-layout">
+  <form id="career-form" class="panel form-grid" enctype="multipart/form-data">
+    <div class="form-intro full"><span class="step-number">1</span><div><h2>Tell us about your experience</h2><p>Your details are used only to generate this result.</p></div></div>
+    <label>Current role<input name="current_role" value="Customer Support Executive" required></label>
+    <label>Years of experience<input name="years_experience" type="number" min="0" max="60" value="3" required></label>
+    <label>Preferred location<select name="preferred_location"><option>London</option><option>Manchester</option><option>Birmingham</option><option>Leeds</option></select></label>
+    <label class="full">Skills, separated by commas<input name="skills" value="customer communication, CRM, problem solving" required></label>
+    <div class="full resume-upload-card">
+      <div class="resume-heading"><span class="resume-icon">CV</span><div><h3>Upload an existing resume from your computer</h3><p>Select your own file. This feature reads your resume—it does not generate one.</p></div></div>
+      <label class="native-upload-label" for="resume-file">Choose Resume</label>
+      <input id="resume-file" class="native-file-input" name="resume" type="file" accept=".pdf,.docx,.txt">
+      <p id="resume-file-status" class="file-status">No resume selected · PDF, DOCX or TXT · maximum 5 MB</p>
+      <div id="resume-actions" class="resume-actions" hidden>
+        <button id="replace-resume" class="secondary-button" type="button">Choose Different Resume</button>
+        <button id="remove-resume" class="danger-link-button" type="button">Remove Resume</button>
+      </div>
+      <p class="format-note">Older Microsoft Word <code>.doc</code> files are not supported; open them in Word and save as <code>.docx</code>.</p>
+      <small class="privacy-note">Your file is processed in memory for this request and is not stored by the demo.</small>
+    </div>
+    <details class="full"><summary>Or paste CV text instead</summary><label><textarea name="cv_text" rows="5" placeholder="Paste CV text here. Avoid unnecessary personal details."></textarea></label></details>
+    <button class="primary-button" type="submit">Find my career matches <span>→</span></button>
+  </form>
+  <aside class="trust-panel"><span class="eyebrow">What you will receive</span><h2>Your personalised career report</h2><ul><li><b>Best-fit careers</b><span>Roles aligned with your experience</span></li><li><b>Skills analysis</b><span>Transferable strengths and gaps</span></li><li><b>Salary insights</b><span>Trusted local sample data</span></li><li><b>Relevant jobs</b><span>Current WhatJobs-style listings</span></li></ul><div class="ai-note"><b>AI-assisted guidance</b><p>Use recommendations as career-planning support, not as a hiring decision.</p></div></aside>
+</div>
+<div id="career-result" class="result" aria-live="polite"></div>
+{% endblock %}
+

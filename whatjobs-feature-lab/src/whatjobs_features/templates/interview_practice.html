@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block title %}Live Interview Coach | WhatJobs{% endblock %}
+{% block content %}
+<section class="career-hero compact">
+  <div>
+    <span class="eyebrow light">WhatJobs AI · Powered by Gemini</span>
+    <h1>Your live interview coach.</h1>
+    <p>Tell us about the role first, then ask any interview or job-related question.</p>
+  </div>
+</section>
+
+<div class="interview-workspace">
+  <form id="interview-profile-form" class="panel profile-panel">
+    <div class="form-intro">
+      <span class="step-number">1</span>
+      <div><h2>Set your interview context</h2><p>This helps Gemini tailor every answer.</p></div>
+    </div>
+    <label>Target role<input name="role" value="Software Engineer" required></label>
+    <label>Experience level<select name="experience_level"><option value="entry">Entry</option><option value="mid" selected>Mid</option><option value="senior">Senior</option></select></label>
+    <label>Skills, separated by commas<input name="skills" value="Python, Flask, REST APIs"></label>
+    <label>Job description (optional)<textarea name="job_description" rows="5" placeholder="Paste the relevant job description for more specific guidance."></textarea></label>
+    <button class="primary-button" type="submit">Generate questions &amp; start coaching <span>→</span></button>
+  </form>
+
+  <section id="interview-chat-panel" class="chat-panel" aria-live="polite">
+    <div class="chat-header"><div><span class="online-dot"></span><b>WhatJobs Interview Coach</b></div><span id="chat-context">Complete your profile to begin</span></div>
+    <div id="interview-messages" class="chat-messages">
+      <div class="empty-chat"><span>W?</span><h2>Ask about your interview</h2><p>After setting your role, use the question bar for interview preparation, answer guidance, job-search questions, or anything unclear about the hiring process.</p></div>
+    </div>
+    <div id="chat-actions" class="chat-actions" hidden>
+      <button type="button" data-chat-question="Give me more interview questions for this role.">More questions</button>
+      <button type="button" data-chat-question="Start a mock interview. Ask me one question at a time and wait for my answer.">Start mock interview</button>
+      <button type="button" data-chat-question="Help me improve an interview answer. Ask me to paste my answer first.">Review my answer</button>
+    </div>
+    <form id="interview-chat-form" class="chat-composer">
+      <label class="sr-only" for="interview-question">Interview or job-related question</label>
+      <textarea id="interview-question" name="question" rows="2" maxlength="4000" placeholder="Ask an interview or job-related question…" disabled required></textarea>
+      <button type="submit" disabled>Ask Gemini <span>→</span></button>
+    </form>
+    <p class="scope-note">The coach answers interview, career, CV, salary, job-search and hiring-process questions only.</p>
+  </section>
+</div>
+{% endblock %}

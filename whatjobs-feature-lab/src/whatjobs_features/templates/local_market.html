@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Local Job Market Explorer{% endblock %}
+{% block content %}
+<section class="page-heading"><span class="eyebrow">Market intelligence</span><h1>Local Job Market Explorer</h1></section>
+<form id="market-form" class="panel form-grid">
+  <label>Role<select name="role"><option>Software Engineer</option><option>Data Analyst</option><option>Customer Support Executive</option><option>Marketing Manager</option><option>Project Manager</option></select></label>
+  <label>Location<select name="location"><option>London</option><option>Manchester</option><option>Birmingham</option><option>Leeds</option></select></label>
+  <button type="submit">Explore market</button>
+</form>
+<div id="market-result" class="result" aria-live="polite"></div>
+{% endblock %}
+
