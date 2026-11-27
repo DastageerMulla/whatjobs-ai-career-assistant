@@ -1,65 +1,163 @@
-# WhatJobs Feature Lab
+# WhatJobs AI Feature Lab
 
-A production-shaped local Flask application demonstrating four job-seeker features:
+A production-style Flask prototype demonstrating AI-powered features that could be integrated into the WhatJobs platform.
 
-1. Local Job Market Explorer
-2. Company Job Hubs
-3. AI Career Matcher
-4. Interview Questions and Practice
+The application currently uses realistic local sample data for jobs, companies, salaries, and market information. Gemini powers career recommendations, interview preparation, and contextual career conversations.
 
-Jobs, companies, salaries and market figures are clearly labelled sample data. AI features call
-Gemini for real and validate every response against a Pydantic JSON schema.
+> This is a development prototype. It is not currently connected to the production WhatJobs database, internal APIs, or MCP servers.
 
-## Run locally in PyCharm
+## Features
 
-1. Open this directory as a PyCharm project.
-2. Create a Python 3.11+ virtual environment.
-3. Open the PyCharm terminal and run:
+### 1. Local Job Market Explorer
 
-```powershell
-python -m pip install -e ".[dev]"
-Copy-Item .env.example .env
-```
+Explore the employment market for a selected role and location.
 
-4. Put your Gemini API key in `.env`:
+It displays:
 
-```dotenv
-GEMINI_API_KEY=your-key-here
-GEMINI_MODEL=gemini-2.5-flash-lite
-```
+- Total matching jobs
+- Average salary
+- Minimum and maximum salary
+- Market demand
+- Top hiring companies
+- Related roles
+- Current job listings
+- Apply on WhatJobs buttons
 
-If that legacy model is unavailable for your API project, change only `GEMINI_MODEL` to a model
-available to the project.
+### 2. Company Job Hubs
 
-5. Start the application:
+View a company profile and its available opportunities.
 
-```powershell
-python wsgi.py
-```
+It includes:
 
-6. Open <http://127.0.0.1:5000>.
+- Verified company information
+- Industry and headquarters
+- Company description
+- Current job listings
+- Available roles and locations
+- Salary ranges
+- Apply on WhatJobs buttons
 
-## Tests
+### 3. AI Career Matcher
 
-```powershell
-python -m pytest
-```
+Receive personalized career recommendations based on experience, skills, location, and resume content.
 
-The normal test suite never calls Gemini. It uses a deterministic fake client so it is fast and
-does not spend API quota. The application itself uses the real Gemini integration when an API key
-is configured.
+It provides:
 
-## API endpoints
+- Between 1 and 5 suitable career recommendations
+- Career match scores
+- Suitability explanations
+- Transferable skills
+- Missing skills
+- Salary information
+- Relevant job listings
 
-| Method | Endpoint | Source |
-|---|---|---|
-| GET | `/api/v1/health` | Application |
-| GET | `/api/v1/markets/<role>/<location>` | Local sample data |
-| GET | `/api/v1/companies/<slug>` | Local sample data |
-| POST | `/api/v1/career-matches` | Gemini + local sample data |
-| POST | `/api/v1/interview-practice` | Gemini + local sample data |
+Supported resume formats:
 
-## Future portal integration
+- PDF
+- DOCX
+- TXT
 
-Replace `JsonRepository` with adapters for the WhatJobs database or APIs. Feature services and UI
-routes can remain stable because factual data access is isolated from business and AI logic.
+Resume files are processed in memory and are not permanently stored by the prototype.
+
+### 4. Interview Questions and Live Practice
+
+Prepare for interviews using role-specific Gemini guidance.
+
+It supports:
+
+- Profile-based interview questions
+- Answer guidance
+- Sample answers
+- Skills assessed
+- Mock interview conversations
+- Answer review
+- Follow-up questions
+- Job-search and salary questions
+- Context-aware live Gemini chat
+
+## Technology Stack
+
+### Backend
+
+- Python 3.11+
+- Flask
+- Pydantic
+- Jinja2
+- Google GenAI SDK
+
+### AI
+
+- Gemini 2.5 Flash-Lite
+- Structured JSON responses
+- Prompt-based career matching
+- Contextual interview coaching
+
+### Frontend
+
+- HTML5
+- Custom CSS
+- Vanilla JavaScript
+- Fetch API
+- Responsive WhatJobs-style interface
+
+### Data
+
+- Local JSON fixtures
+- Sample jobs
+- Sample companies
+- Salary records
+- Market statistics
+- Interview content
+
+### Resume Processing
+
+- `pypdf` for PDF extraction
+- `python-docx` for DOCX extraction
+- Native TXT processing
+
+### Testing and Quality
+
+- Pytest
+- Ruff
+- JavaScript syntax validation
+- Pydantic request and response validation
+
+## Project Structure
+
+```text
+whatjobs-ai-feature-lab/
+├── data/
+│   └── fixtures/
+│       ├── companies.json
+│       ├── interview_questions.json
+│       ├── jobs.json
+│       ├── market_statistics.json
+│       └── salaries.json
+│
+├── src/
+│   └── whatjobs_features/
+│       ├── features/
+│       │   ├── career_matcher.py
+│       │   ├── company_hubs.py
+│       │   ├── interview_practice.py
+│       │   └── local_markets.py
+│       │
+│       ├── integrations/
+│       │   ├── gemini.py
+│       │   └── resume_parser.py
+│       │
+│       ├── static/
+│       ├── templates/
+│       ├── api.py
+│       ├── config.py
+│       ├── errors.py
+│       ├── repositories.py
+│       ├── schemas.py
+│       └── web.py
+│
+├── tests/
+├── .env.example
+├── pyproject.toml
+├── run_latest.ps1
+├── wsgi.py
+└── README.md
